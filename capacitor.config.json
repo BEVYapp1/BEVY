@@ -1,5 +1,5 @@
 {
-  "appId": "com.bevyapp1.app",
+  "appId": "com.bevyapp1.bevy",
   "appName": "BEVY",
-  "webDir": "."
+  "webDir": "www"
 }
